@@ -1,0 +1,8 @@
+# 小红书AI图片生成器
+# 安装依赖：pip install -r requirements.txt
+
+requests>=2.31.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.0
+tqdm>=4.66.1
+pillow>=10.0.0
